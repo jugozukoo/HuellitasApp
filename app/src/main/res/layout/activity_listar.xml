@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="#F7F8FB">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="🐾 HuellitasApp" android:textStyle="bold" android:textColor="#244D43" android:textSize="26sp"
+        android:paddingBottom="8dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Mascotas disponibles para adopción" android:textColor="#40564E" android:textSize="16sp"
+        android:paddingBottom="12dp" />
+    <Button android:id="@+id/botonAgregar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="+ Registrar mascota" />
+    <TextView android:id="@+id/textoVacio" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Cargando mascotas…" android:gravity="center" android:padding="22dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/listaMascotas"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:paddingTop="8dp" />
+</LinearLayout>

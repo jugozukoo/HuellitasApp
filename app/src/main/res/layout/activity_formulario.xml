@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+    android:background="#F7F8FB">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/tituloFormulario" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Registrar mascota" android:textColor="#244D43" android:textSize="24sp" android:textStyle="bold" android:paddingBottom="18dp" />
+        <EditText android:id="@+id/campoNombre" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Nombre de la mascota" android:inputType="textCapWords" android:maxLength="80" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Especie" android:paddingTop="14dp" />
+        <Spinner android:id="@+id/spinnerEspecie" android:layout_width="match_parent" android:layout_height="48dp" />
+        <EditText android:id="@+id/campoEdad" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Edad en años" android:inputType="number" />
+        <CheckBox android:id="@+id/checkVacunado" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="¿Está vacunado?" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Estado de adopción" android:paddingTop="12dp" />
+        <Spinner android:id="@+id/spinnerEstado" android:layout_width="match_parent" android:layout_height="48dp" />
+        <EditText android:id="@+id/campoDescripcion" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:hint="Descripción de la mascota" android:inputType="textMultiLine|textCapSentences"
+            android:minLines="3" android:gravity="top" />
+        <Button android:id="@+id/botonGuardar" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Guardar" />
+    </LinearLayout>
+</ScrollView>

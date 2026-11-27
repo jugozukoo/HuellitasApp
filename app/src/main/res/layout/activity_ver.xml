@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F7F8FB">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="20dp" android:orientation="vertical">
+        <TextView android:id="@+id/detalleNombre" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Cargando mascota…" android:textColor="#244D43" android:textSize="26sp" android:textStyle="bold" android:paddingBottom="18dp" />
+        <TextView android:id="@+id/detalleEspecie" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:paddingBottom="12dp" />
+        <TextView android:id="@+id/detalleEdad" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:paddingBottom="12dp" />
+        <TextView android:id="@+id/detalleVacunado" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:paddingBottom="12dp" />
+        <TextView android:id="@+id/detalleEstado" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:paddingBottom="12dp" />
+        <TextView android:id="@+id/detalleDescripcion" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:paddingBottom="20dp" />
+        <Button android:id="@+id/botonEditar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Editar mascota" />
+        <Button android:id="@+id/botonEliminar" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Eliminar mascota" />
+    </LinearLayout>
+</ScrollView>
